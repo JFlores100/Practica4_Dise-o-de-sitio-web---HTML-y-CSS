@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- FUENTE ELEGANTE -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<title>Restaurante Sabor Gourmet</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="imag/">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>
+            <i class="fa-solid fa-crown"></i>
+            <i class="fa-solid fa-utensils"></i>
+            SABOR PREMIUM IMPERIAL
+        </h1>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">☰</label>
+
+        <ul class="menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="inicio" class="banner">
+    <div class="contenido-banner">
+        <h2>Bienvenido a Sabor Premium Imperial</h2>
+        <p>Experiencias gastronómicas únicas con sabor y elegancia.</p>
+        <a href="#servicios" class="btn">Ver Menú</a>
+    </div>
+</section>
+
+<section id="servicios" class="seccion">
+    <h2>Nuestros Servicios</h2>
+
+    <div class="cards">
+
+        <!-- 1 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-bowl-rice"></i></div>
+            <h3>Platos Tradicionales Bolivianos</h3>
+            <p>Pique Macho Premium<br>Fricasé Imperial<br>Silpancho Especial</p>
+        </div>
+
+        <!-- 2 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-drumstick-bite"></i></div>
+            <h3>Menú de Pollos y Carnes</h3>
+            <p>Pollo Broaster Premium<br>Churrasco Imperial<br>Costillas BBQ Especial</p>
+        </div>
+
+        <!-- 3 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-bowl-food"></i></div>
+            <h3>Sopas Típicas Bolivianas</h3>
+            <p>Sopa de Maní Gourmet<br>Chairo Imperial<br>Ají de Fideo Premium</p>
+        </div>
+
+        <!-- 4 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-plate-wheat"></i></div>
+            <h3>Comida Valluna Selecta</h3>
+            <p>Sajta de Pollo Premium<br>Picante Mixto Imperial<br>Falso Conejo Especial</p>
+        </div>
+
+        <!-- 5 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-bread-slice"></i></div>
+            <h3>Antojitos y Masitas</h3>
+            <p>Salteñas Premium<br>Tucumanas Especiales<br>Empanadas Imperiales</p>
+        </div>
+
+        <!-- 6 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-ice-cream"></i></div>
+            <h3>Postres Tradicionales</h3>
+            <p>Buñuelos con Miel<br>Arroz con Leche Imperial<br>Helado de Canela</p>
+        </div>
+
+        <!-- 7 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-martini-glass-citrus"></i></div>
+            <h3>Bebidas Típicas</h3>
+            <p>Mocochinchi Premium<br>Api Morado Imperial<br>Somó Especial</p>
+        </div>
+
+        <!-- 8 -->
+        <div class="card">
+            <div class="icono"><i class="fa-solid fa-mug-hot"></i></div>
+            <h3>Cafetería y Snacks</h3>
+            <p>Café Boliviano Premium<br>Sandwich Imperial<br>Tostadas Especiales</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="galeria" class="seccion">
+    <h2>Galería</h2>
+
+    <div class="galeria">
+        <img src="imag/imagen1.jpg" alt="Pique Macho">
+        <img src="imag/imagen2.jpg" alt="Pollo Broaster">
+        <img src="imag/imagen3.jpg" alt="Sopa Tradicional">
+        <img src="imag/imagen4.jpg" alt="Comida Gourmet">
+        <img src="imag/imagen5.jpg" alt="Empanadas">
+        <img src="imag/imagen6.jpg" alt="Postres">
+        <img src="imag/imagen7.jpg" alt="Bebidas">
+        <img src="imag/imagen8.jpg" alt="Café">
+        <img src="imag/imagen9.jpg" alt="Carnes">
+        <img src="imag/imagen10.jpg" alt="Restaurante">
+    </div>
+</section>
+
+<section id="contacto" class="seccion">
+    <h2>Contacto</h2>
+
+    <form action="datos_enviados.html" method="GET">
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <input type="email" name="correo" placeholder="Correo Electrónico" required>
+        <input type="text" name="direccion" placeholder="Dirección" required>
+        <textarea name="mensaje" placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Restaurante Sabor Premium Imperial | Calidad, Elegancia y Sabor en cada plato.</p>
+
+    <div class="redes-sociales">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+    </div>
+
+    <p>Síguenos en nuestras redes sociales y disfruta nuevas promociones.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

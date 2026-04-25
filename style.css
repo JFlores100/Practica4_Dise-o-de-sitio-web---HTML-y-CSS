@@ -1,0 +1,500 @@
+/* =======================================================
+   RESET GENERAL
+======================================================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:#f5f5f5;
+    color:#222;
+    line-height:1.6;
+}
+
+/* =======================================================
+   HEADER
+======================================================= */
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:1000;
+    background:rgb(54,141,141);
+    backdrop-filter:blur(10px);
+    box-shadow:0 4px 10px rgba(0,0,0,0.25);
+}
+
+.navbar{
+    max-width:1300px;
+    margin:auto;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.navbar h1{
+    font-size:32px;
+    color:#1b0780;
+    letter-spacing:2px;
+    font-weight:bold;
+    text-shadow:0 3px 8px rgba(0,0,0,0.3);
+}
+
+/* =======================================================
+   MENÚ
+======================================================= */
+.menu{
+    display:flex;
+    list-style:none;
+    gap:18px;
+}
+
+.menu li a{
+    display:inline-block;
+    padding:12px 22px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:700;
+    font-size:15px;
+    color:white;
+    background:linear-gradient(135deg,#ff9800,#ff5722);
+    box-shadow:0 8px 18px rgba(255,152,0,0.30);
+    transition:0.35s;
+}
+
+.menu li a:hover{
+    transform:translateY(-4px) scale(1.05);
+    box-shadow:0 14px 24px rgba(255,152,0,0.40);
+}
+
+#menu-toggle{
+    display:none;
+}
+
+.menu-icon{
+    display:none;
+    color:white;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* =======================================================
+   BANNER
+======================================================= */
+.banner{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url('imag/banner.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.contenido-banner{
+    max-width:700px;
+    color:white;
+}
+
+.contenido-banner h2{
+    font-family:'Georgia', serif;
+    font-size:65px;
+    font-style:italic;
+    font-weight:bold;
+    color:#ffffff;
+    letter-spacing:2px;
+    text-shadow:0 6px 15px rgba(0,0,0,0.45);
+    margin-bottom:20px;
+    transform:skew(-4deg);
+}
+
+.contenido-banner p{
+    font-family:'Times New Roman', serif;
+    font-size:28px;
+    font-style:italic;
+    color:#f5f5f5;
+    letter-spacing:1px;
+    text-shadow:0 4px 10px rgba(0,0,0,0.35);
+    margin-bottom:35px;
+    transform:skew(-3deg);
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:#e68900;
+    transform:scale(1.08);
+}
+
+/* =======================================================
+   SECCIONES GENERALES
+======================================================= */
+.seccion{
+    padding:90px 40px;
+    text-align:center;
+}
+
+.seccion h2{
+    font-size:42px;
+    margin-bottom:50px;
+}
+
+/* =======================================================
+   SERVICIOS
+======================================================= */
+#servicios{
+    background:
+    linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url('imag/servicios.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,300px));
+    justify-content:center;
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:35px 25px;
+    border-radius:20px;
+    box-shadow:0 12px 25px rgba(0,0,0,0.10);
+    transition:0.4s;
+    border:8px solid #3686c8;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+}
+
+.icono{
+    width:80px;
+    height:80px;
+    margin:auto auto 20px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#000000,#05a5ad);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:38px;
+}
+
+.card h3{
+    font-size:24px;
+    margin-bottom:15px;
+    color:#222;
+}
+
+.card p{
+    color:#666;
+}
+
+/* =======================================================
+   GALERÍA
+======================================================= */
+#galeria{
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url('imag/galeria.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    transition:0.5s;
+}
+
+.galeria img:hover{
+    transform:scale(1.08);
+    box-shadow:0 15px 35px rgba(0,0,0,0.30);
+}
+
+/* =======================================================
+   CONTACTO
+======================================================= */
+#contacto{
+    background:
+    linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url('imag/contacto.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    color:white;
+    text-align:center;
+}
+
+#contacto .contenedor-contacto{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:25px;
+    width:100%;
+}
+
+form{
+    width:100%;
+    max-width:520px;
+    margin:0 auto;
+    padding:35px;
+    background:rgba(184,188,169,0.96);
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.12);
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:16px 18px;
+    border:2px solid #e0e0e0;
+    border-radius:14px;
+    font-size:16px;
+    outline:none;
+}
+
+textarea{
+    min-height:140px;
+    resize:none;
+}
+
+button{
+    padding:15px;
+    border:none;
+    border-radius:50px;
+    background:#2facd6;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#resultado{
+    width:100%;
+    max-width:520px;
+    margin:0 auto;
+    padding:25px;
+    border-radius:18px;
+    background:rgba(184,188,169,0.96);
+    color:#222;
+    text-align:left;
+    box-shadow:0 10px 25px rgba(0,0,0,0.10);
+}
+
+/* =======================================================
+   FOOTER
+======================================================= */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+.redes-sociales{
+    display:flex;
+    justify-content:center;
+    gap:50px;
+    margin:18px 0;
+}
+
+.redes-sociales a{
+    font-size:28px;
+    color:white;
+    transition:0.3s;
+}
+
+.redes-sociales a:hover{
+    color:#ff9800;
+    transform:scale(1.15);
+}
+
+/* =======================================================
+   RESPONSIVE CELULAR
+======================================================= */
+@media (max-width:768px){
+
+body{
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    position:relative;
+}
+
+.navbar{
+    padding:12px 15px;
+    flex-direction:column;
+    gap:12px;
+}
+
+.navbar h1{
+    font-size:18px;
+    text-align:center;
+    line-height:1.4;
+}
+
+/* MENU */
+.menu-icon{
+    display:block;
+    font-size:28px;
+}
+
+.menu{
+    display:none;
+    flex-direction:column;
+    width:100%;
+    gap:10px;
+}
+
+.menu li a{
+    display:block;
+    width:100%;
+    text-align:center;
+    padding:12px;
+}
+
+#menu-toggle:checked ~ .menu{
+    display:flex;
+}
+
+/* BANNER */
+.banner{
+    min-height:auto;
+    padding:60px 15px;
+    background-attachment:scroll;
+}
+
+.contenido-banner h2{
+    font-size:30px;
+    line-height:1.3;
+    transform:none;
+}
+
+.contenido-banner p{
+    font-size:16px;
+    line-height:1.5;
+    transform:none;
+}
+
+/* SECCIONES */
+.seccion{
+    padding:60px 15px;
+}
+
+.seccion h2{
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+/* SERVICIOS */
+#servicios{
+    background-attachment:scroll;
+}
+
+.cards{
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.card{
+    padding:22px 15px;
+}
+
+.card h3{
+    font-size:20px;
+}
+
+/* GALERIA */
+#galeria{
+    background-attachment:scroll;
+}
+
+.galeria{
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+}
+
+.galeria img{
+    height:140px;
+}
+
+/* CONTACTO */
+#contacto{
+    background-attachment:scroll;
+}
+
+form,
+#resultado{
+    width:100%;
+    max-width:100%;
+    padding:20px;
+}
+
+input,
+textarea{
+    font-size:15px;
+    padding:12px;
+}
+
+button{
+    font-size:15px;
+    padding:12px;
+}
+
+/* FOOTER */
+footer{
+    padding:20px 15px;
+}
+
+.redes-sociales{
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.redes-sociales a{
+    font-size:24px;
+}
+
+}

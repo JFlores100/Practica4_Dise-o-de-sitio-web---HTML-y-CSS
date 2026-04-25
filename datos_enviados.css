@@ -1,0 +1,40 @@
+body{
+    font-family: Arial;
+    background:linear-gradient(100deg,#fb00ff,#3122ff);
+    padding: 50px;
+}
+
+.caja{
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+h2{
+    text-align: center;
+    color: #323580;
+    margin-bottom: 20px;
+}
+
+p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+a{
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #21aa3a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+a:hover{
+    background: #00796b;
+}

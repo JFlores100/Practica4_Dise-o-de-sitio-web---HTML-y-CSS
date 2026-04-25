@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Datos Enviados</title>
+
+<link rel="stylesheet" href="datos_enviados.css">
+</head>
+
+<body>
+
+<div class="caja">
+<h2>Informacion Registrada</h2>
+
+<p><strong>Nombre:</strong> <span id="nombre"></span></p>
+<p><strong>Correo:</strong> <span id="correo"></span></p>
+<p><strong>Dirección:</strong> <span id="direccion"></span></p>
+<p><strong>Mensaje:</strong> <span id="mensaje"></span></p>
+
+<a href="index.html" class="btn-volver">Volver</a>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("nombre").textContent = params.get("nombre") || "";
+document.getElementById("correo").textContent = params.get("correo") || "";
+document.getElementById("direccion").textContent = params.get("direccion") || "";
+document.getElementById("mensaje").textContent = params.get("mensaje") || "";
+</script>
+
+</body>
+</html>
